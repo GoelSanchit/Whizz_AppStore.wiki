@@ -15,4 +15,4 @@ This is just a first step in the path of creating a market focused mobile applic
 • A lot of time is saved since the user need not wait for the downloading to complete, then there is installation too. When others will be waiting for their app to be downloaded and installed, a Whizz user can simply access the app by ‘just a tap’.
 
 ## Screen Shots
-![](http://imgur.com/TzOxD1M)
+![](http://i.imgur.com/6NsnKur.png)
